@@ -1,0 +1,4 @@
+season,tracked_players,tracked_plays,tracked_player_plays,pp_only,tracking_only,matched,tracking_rows_without_pp_play,pp_rows_without_tracked_play,unknown_player,two_teams,player_plays_with_opponent,max_tracked_players,unequal_lengths,duplicate_times,nullified,play_ticks_p10,play_ticks_p25,play_ticks_p50,play_ticks_p75,play_ticks_p90,all_seasons_distinct_players
+2023,122,25195,39146,68,426,38720,127,30,0,7428,17838,6,0,0,1144,54,61,69,80,93,401
+2024,247,32638,86219,180,837,85382,50,64,0,18286,61752,9,1,0,3184,54,60,69,80,93,401
+2025,353,34617,125742,147,970,124772,14,3,0,28734,113073,11,3,0,4529,54,61,69,80,92,401

@@ -1,0 +1,115 @@
+{
+  "drill_attempts": {
+    "individual_attempt_counts": null,
+    "note": "Combine results do not distinguish repeated attempts.",
+    "players_with_recorded_result": {
+      "bench_reps": 192,
+      "broad_jump": 423,
+      "forty": 424,
+      "short_shuttle": 201,
+      "ten_yd_split": 425,
+      "three_cone": 180,
+      "vertical": 438
+    }
+  },
+  "nfl_outcomes": {
+    "matched_players": 510,
+    "players_active_in_a_game": 422,
+    "players_with_all_outcomes": 510,
+    "players_with_any_outcome": 510,
+    "players_with_snaps": 415
+  },
+  "players_by_combine_position": {
+    "DB": 122,
+    "DL": 118,
+    "OL": 121,
+    "TE": 42,
+    "WR": 107
+  },
+  "players_by_nfl_position": {
+    "C": 20,
+    "CB": 60,
+    "DB": 5,
+    "DE": 36,
+    "DT": 47,
+    "FB": 1,
+    "FS": 25,
+    "G": 51,
+    "ILB": 2,
+    "MLB": 1,
+    "NT": 5,
+    "OLB": 30,
+    "RB": 1,
+    "SS": 28,
+    "T": 50,
+    "TE": 42,
+    "WR": 106
+  },
+  "tables": {
+    "combine_results": {
+      "missing_by_column": {
+        "arm_length": 0,
+        "bench_reps": 318,
+        "broad_jump": 87,
+        "combine_height": 0,
+        "combine_position": 0,
+        "combine_weight": 0,
+        "draft_year": 0,
+        "forty": 86,
+        "hand_size": 0,
+        "nfl_id": 0,
+        "ngs_athleticism_score": 0,
+        "ngs_college_production_score": 1,
+        "ngs_final_score": 1,
+        "short_shuttle": 309,
+        "ten_yd_split": 85,
+        "three_cone": 330,
+        "vertical": 72,
+        "wing_span": 0
+      },
+      "rows": 510
+    },
+    "games": {
+      "missing_by_column": {
+        "game_id": 0,
+        "game_key": 0,
+        "home_team_abbr": 0,
+        "season": 0,
+        "season_type": 0,
+        "visitor_team_abbr": 0,
+        "week": 0
+      },
+      "rows": 1002
+    },
+    "player_career_successes": {
+      "missing_by_column": {
+        "ap_all_pro_1st_team": 0,
+        "ap_all_pro_2nd_team": 0,
+        "career_defensive_snaps": 0,
+        "career_games_active": 0,
+        "career_games_started": 0,
+        "career_offensive_snaps": 0,
+        "career_special_teams_snaps": 0,
+        "nfl_id": 0,
+        "pro_bowl_original_ballot": 0
+      },
+      "rows": 510
+    },
+    "players": {
+      "missing_by_column": {
+        "birth_date": 0,
+        "college_conference": 0,
+        "college_name": 0,
+        "display_name": 0,
+        "draft_overall_pick": 127,
+        "draft_pick_within_round": 127,
+        "draft_round": 127,
+        "draft_year": 0,
+        "nfl_id": 0,
+        "nfl_position": 0
+      },
+      "rows": 510
+    }
+  },
+  "unique_players": 510
+}

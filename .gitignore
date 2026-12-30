@@ -19,7 +19,9 @@ kaggle.json
 *.joblib
 *.h5
 *.pt
-data/
+/data/*
+!/data/*.py
+*.csv.gz
 datasets/
 models/
 
@@ -39,3 +41,16 @@ build/
 .AppleDouble
 .LSOverride
 .vscode/
+
+# Only aggregate audit tables are versioned
+!audit/physical.csv
+!audit/overlap.csv
+!audit/samples.csv
+!audit/outcomes.csv
+!audit/categories.csv
+!audit/tracking.csv
+!audit/events.csv
+!audit/frames.csv
+!audit/consistency.csv
+.access_token
+access_token
