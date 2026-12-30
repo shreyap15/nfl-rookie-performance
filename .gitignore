@@ -1,0 +1,41 @@
+# --- Virtual Environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Secrets & API Keys ---
+.env
+.env.*
+kaggle.json
+
+# --- Large Datasets & Model Artifacts ---
+*.csv
+*.parquet
+*.feather
+*.zip
+*.tar.gz
+*.pkl
+*.joblib
+*.h5
+*.pt
+data/
+datasets/
+models/
+
+# --- Python Cache & Build Files ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+
+# --- macOS & VS Code System Files ---
+.DS_Store
+.AppleDouble
+.LSOverride
+.vscode/
